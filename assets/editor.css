@@ -1,0 +1,22 @@
+#pcpk-editor .pcpk-admin-preview img {
+    display: block;
+    max-width: 240px;
+    max-height: 160px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: 10px 0;
+}
+#pcpk-editor .pcpk-download-row { min-width: 0; border: 1px solid #ccc; padding: 12px; margin: 12px 0; }
+#pcpk-editor .pcpk-admin-preview img { max-width: min(240px, 100%); }
+
+#pcpk-editor .pcpk-drag { cursor: grab; touch-action: none; }
+#pcpk-editor .pcpk-sort-placeholder { border: 2px dashed #075e75; height: 100px; }
+#pcpk-editor .pcpk-file-info { overflow-wrap: anywhere; color: #53616b; }
+#pcpk-quick-contact { margin: 16px 0; }
+#pcpk-quick-contact summary { cursor: pointer; }
+
+#pcpk-editor .pcpk-pro-preview { margin: 20px 0; padding: 20px; border: 1px solid #b6cbd2; border-left: 4px solid #075e75; border-radius: 4px; background: #f0f7f9; }
+#pcpk-editor .pcpk-pro-preview strong { display: inline-block; padding: 3px 8px; border-radius: 3px; background: #075e75; color: #fff; }
+#pcpk-editor .pcpk-pro-preview ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 8px 24px; margin: 16px 0; padding-left: 20px; list-style: disc; }
+#pcpk-editor .pcpk-pro-preview .button { white-space: normal; }

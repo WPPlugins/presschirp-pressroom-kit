@@ -1,0 +1,10 @@
+/* Settings screen */
+.pcpk-settings-logo { display: inline-block; vertical-align: middle; margin-right: 12px; border-radius: 8px; }
+.pcpk-settings-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pcpk-settings-license { margin-top: 24px; padding: 12px 16px; }
+
+/* Press release list: statistics columns */
+.column-pcpk_views { width: 7em; }
+.column-pcpk_download_counts { width: 13em; }
+.column-pcpk_download_counts li { overflow-wrap: anywhere; }
+.column-pcpk_download_counts summary { cursor: pointer; }

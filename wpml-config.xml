@@ -1,0 +1,9 @@
+<wpml-config>
+  <custom-types><custom-type translate="1">pcpk_release</custom-type><custom-type translate="1">pcpk_contact</custom-type></custom-types>
+  <custom-fields>
+    <custom-field action="copy">_pcpk_preview</custom-field>
+    <custom-field action="copy">_pcpk_contact_id</custom-field>
+    <custom-field action="translate">_pcpk_contact_details</custom-field>
+    <custom-field action="copy-once">_pcpk_downloads</custom-field>
+  </custom-fields>
+</wpml-config>
